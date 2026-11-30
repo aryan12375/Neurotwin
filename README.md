@@ -1,16 +1,16 @@
 # NeuroTwin: Neural Digital Twin Dashboard
 
-NeuroTwin is a high-performance neural digital twin platform that utilizes LSTM-based Variational Autoencoders (VAEs) to create interactive virtual replicas of complex, time-series-driven systems.
+NeuroTwin uses an LSTM-based Variational Autoencoder (VAE) to build a "digital twin" of a time-series system. It learns what normal looks like, flags anomalies, and lets you run what-if simulations.
 
-## 🚀 Key Features
+## Key Features
 
-- **LSTM-VAE Modeling**: Sophisticated latent space representation of complex sequential data.
+- **LSTM-VAE Modeling**: learns a compact latent representation of the sequence data.
 - **Real-time Anomaly Detection**: Proactive monitoring for system health and unexpected behavior.
 - **Predictive Analytics**: Forecasting future system states with deep learning.
 - **What-If Simulations**: Interactive modeling of hypothetical scenarios to forecast system behavior under varying operational parameters.
 - **Modern Dashboard**: A sleek UI built with PySide6 for intuitive data visualization and control.
 
-## 🛠️ Installation
+## Installation
 
 1. **Clone the repository**:
    ```bash
@@ -23,7 +23,7 @@ NeuroTwin is a high-performance neural digital twin platform that utilizes LSTM-
    pip install -r requirements.txt
    ```
 
-## 💻 Usage
+## Usage
 
 To launch the NeuroTwin Dashboard, run:
 
@@ -37,7 +37,7 @@ Or run the main training and evaluation script:
 python main.py
 ```
 
-## 🏗️ Project Structure
+## Project Structure
 
 - `models/`: Neural network architectures (LSTM-VAE).
 - `training/`: Training loops and logic.
@@ -47,4 +47,4 @@ python main.py
 - `data/`: Sample datasets for training and testing.
 
 ---
-Built with ❤️ by [aryan12375](https://github.com/aryan12375)
+Built by [aryan12375](https://github.com/aryan12375)
