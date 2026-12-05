@@ -1,3 +1,5 @@
+from pathlib import Path
+
 import torch
 from torch.utils.data import DataLoader, TensorDataset
 import matplotlib.pyplot as plt
@@ -39,7 +41,8 @@ print(model)
 # Train
 train_model(model, train_loader, X_val, y_val, EPOCHS, LR)
 
-torch.save(model.state_dict(), "models/neurotwin.pth")
+MODEL_PATH = Path(__file__).resolve().parent / "models" / "neurotwin.pth"
+torch.save(model.state_dict(), MODEL_PATH)
 
 # Evaluate
 predictions, pred_np, actual_np, pred_real, actual_real = evaluate(model, X_test, y_test, scaler)
